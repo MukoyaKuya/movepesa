@@ -1,0 +1,44 @@
+# --- Python / Django ---
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+server/staticfiles/
+server/media/
+.venv/
+venv/
+env/
+*.sqlite3
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+.cache/
+
+# --- Environment ---
+.env
+.env.local
+.env.production
+.env.development
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Docker ---
+docker-compose.override.yml
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS ---
+Thumbs.db

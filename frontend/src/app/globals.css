@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  --color-lipia-50: #ecfdf5;
+  --color-lipia-100: #d1fae5;
+  --color-lipia-200: #a7f3d0;
+  --color-lipia-300: #6ee7b7;
+  --color-lipia-400: #34d399;
+  --color-lipia-500: #10b981;
+  --color-lipia-600: #059669;
+  --color-lipia-700: #047857;
+  --color-lipia-800: #065f46;
+  --color-lipia-900: #064e3b;
+}
+
+body {
+  font-family: var(--font-sans);
+}
